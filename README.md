@@ -1,10 +1,13 @@
 # `db_animelist` — Sistem Katalog & Pelacakan Tontonan Anime
 
 Proyek Akhir Mata Kuliah **Basis Data I** (Pertemuan 9–14) yang mengimplementasikan perancangan dan pengelolaan basis data relasional menggunakan **MySQL 8.0+ / MariaDB 10.4+ (XAMPP)** (`InnoDB`, `utf8mb4`, normalisasi **3NF**).
-[Presentasi Akhir Basis Data - db_animelist](https://github.com/CountZeroID/Final-Project-Basdat/blob/main/outputs/Presentasi-Akhir-Basis-Data-db_animelist.pptx)
 
-- [Folder Uji Akses](uji_akses/)
+**Tautan Cepat:**
 - [Skrip SQL Utama (`db_animelist.sql`)](db_animelist.sql)
+- [Panduan Langkah-Langkah Uji Akses & Transaksi (`uji_akses/README.md`)](uji_akses/README.md) · [Folder Uji Akses (`uji_akses/`)](uji_akses/)
+- [Presentasi Akhir Basis Data (`outputs/Presentasi-Akhir-Basis-Data-db_animelist.pptx`)](outputs/Presentasi-Akhir-Basis-Data-db_animelist.pptx)
+- [Laporan Proyek Akhir Word (`outputs/Laporan-Proyek-Akhir-Basis-Data-db_animelist.docx`)](outputs/Laporan-Proyek-Akhir-Basis-Data-db_animelist.docx)
+- [Panduan Bukti Tangkapan Layar (`bukti/README.md`)](bukti/README.md)
 
 ---
 
@@ -142,7 +145,9 @@ erDiagram
 
 ### 5.2 Pengujian Peran DCL & Error Transaksi
 
-Skrip pengujian terpisah tersedia di folder [`uji_akses/`](uji_akses/):
+> **Panduan lengkap langkah demi langkah** (prasyarat, perintah login CLI/phpMyAdmin/MySQL Workbench, urutan eksekusi, verifikasi hasil, serta pemecahan masalah) tersedia pada **[`uji_akses/README.md`](uji_akses/README.md)**.
+
+Daftar skrip pengujian terpisah di folder [`uji_akses/`](uji_akses/):
 
 - [`uji_akses/uji_akses_admin.sql`](uji_akses/uji_akses_admin.sql) — Login sebagai `admin_animelist` (Password: `AdminAnime2026!`)
 - [`uji_akses/uji_akses_staf.sql`](uji_akses/uji_akses_staf.sql) — Login sebagai `staf_animelist` (Password: `StafAnime2026!`), membuktikan `UPDATE` berhasil & `DELETE` pada tabel transaksi gagal (`ERROR 1142`)
@@ -155,3 +160,10 @@ Skrip pengujian terpisah tersedia di folder [`uji_akses/`](uji_akses/):
 ### 5.3 Bukti Tangkapan Layar (`bukti/`)
 
 Lihat panduan lengkap daftar screenshot `EXPLAIN`, `SHOW GRANTS`, `ERROR 1142`, dan `ROLLBACK` pada [`bukti/README.md`](bukti/README.md).
+
+### 5.4 Dokumentasi Presentasi, Laporan, & Audit (`outputs/`)
+
+- [`outputs/Presentasi-Akhir-Basis-Data-db_animelist.pptx`](outputs/Presentasi-Akhir-Basis-Data-db_animelist.pptx) — Slide presentasi 10 halaman (16:9, tema *Paper & Ink*) lengkap dengan diagram ERD dan *speaker notes*
+- [`outputs/Laporan-Proyek-Akhir-Basis-Data-db_animelist.docx`](outputs/Laporan-Proyek-Akhir-Basis-Data-db_animelist.docx) — Laporan lengkap proyek akhir dalam format Word
+- [`outputs/Naskah-Pembicara-dan-QA.docx`](outputs/Naskah-Pembicara-dan-QA.docx) & [`outputs/Naskah-Pembicara-dan-QA.md`](outputs/Naskah-Pembicara-dan-QA.md) — Naskah pembicara 10 slide (durasi 9:55) dan 5 Q&A dosen
+- [`outputs/Laporan-Audit-Kepatuhan.md`](outputs/Laporan-Audit-Kepatuhan.md) — Laporan pencocokan artefak proyek terhadap instruksi tugas dan rubrik penilaian
