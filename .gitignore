@@ -1,0 +1,10 @@
+# Sistem & Editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+
+# Log & Backup Sementara
+*.log
+*.bak
+*.tmp
