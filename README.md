@@ -3,6 +3,9 @@
 Proyek Akhir Mata Kuliah **Basis Data I** (Pertemuan 9–14) yang mengimplementasikan perancangan dan pengelolaan basis data relasional menggunakan **MySQL 8.0+ / MariaDB 10.4+ (XAMPP)** (`InnoDB`, `utf8mb4`, normalisasi **3NF**).
 [Presentasi Akhir Basis Data - db_animelist](https://github.com/CountZeroID/Final-Project-Basdat/blob/main/outputs/Presentasi-Akhir-Basis-Data-db_animelist.pptx)
 
+- [Folder Uji Akses](uji_akses/)
+- [Skrip SQL Utama (`db_animelist.sql`)](db_animelist.sql)
+
 ---
 
 ## 1. Analisis Kebutuhan Bisnis & Aturan (*Business Rules*)
