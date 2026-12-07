@@ -372,7 +372,8 @@ SELECT * FROM v_aktivitas_pengguna LIMIT 10;
 -- ============================================================================
 -- BAGIAN 5: OPTIMASI PERFORMA (EXPLAIN SEBELUM VS SESUDAH CREATE INDEX)
 -- ============================================================================
--- 5A. [BEFORE INDEX] Cek rencana eksekusi sebelum indeks dibuat (type = ALL)
+-- 5A. [BEFORE INDEX] Cek rencana eksekusi sebelum indeks dibuat
+--      (tidak ada indeks kandidat untuk tanggal_selesai: possible_keys = NULL, rows = seluruh tabel)
 EXPLAIN SELECT id_anime, COUNT(*) AS total_tamat
 FROM daftar_tontonan
 WHERE tanggal_selesai BETWEEN '2026-03-01' AND '2026-03-31'
