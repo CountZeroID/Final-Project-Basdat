@@ -163,7 +163,7 @@ Lihat panduan lengkap daftar screenshot `EXPLAIN`, `SHOW GRANTS`, `ERROR 1142`, 
 
 ### 5.4 Dokumentasi Presentasi, Laporan, & Audit (`outputs/`)
 
-- [`outputs/Presentasi-Akhir-Basis-Data-db_animelist.pptx`](outputs/Presentasi-Akhir-Basis-Data-db_animelist.pptx) — Slide presentasi 10 halaman (16:9, tema *Paper & Ink*) lengkap dengan diagram ERD dan *speaker notes*.
+- [`outputs/Presentasi-Akhir-Basis-Data-db_animelist.pptx`](outputs/Presentasi-Akhir-Basis-Data-db_animelist.pptx) — Slide presentasi 10 halaman (16:9, tema *Paper & Ink*) lengkap dengan diagram ERD.
 - [`outputs/Laporan-Proyek-Akhir-Basis-Data-db_animelist.docx`](outputs/Laporan-Proyek-Akhir-Basis-Data-db_animelist.docx) — Laporan lengkap proyek akhir dalam format Word.
 - [`outputs/Naskah-Pembicara-dan-QA.docx`](outputs/Naskah-Pembicara-dan-QA.docx) & [`outputs/Naskah-Pembicara-dan-QA.md`](outputs/Naskah-Pembicara-dan-QA.md) — Naskah pembicara 10 slide (durasi 9:55) dan 5 Q&A dosen.
 - [`outputs/Laporan-Audit-Kepatuhan.md`](outputs/Laporan-Audit-Kepatuhan.md) — Laporan pencocokan artefak proyek terhadap instruksi tugas dan rubrik penilaian.
