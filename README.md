@@ -149,11 +149,11 @@ erDiagram
 
 Daftar skrip pengujian terpisah di folder [`uji_akses/`](uji_akses/):
 
-- [`uji_akses/uji_akses_admin.sql`](uji_akses/uji_akses_admin.sql) — Login sebagai `admin_animelist` (Password: `AdminAnime2026!`)
-- [`uji_akses/uji_akses_staf.sql`](uji_akses/uji_akses_staf.sql) — Login sebagai `staf_animelist` (Password: `StafAnime2026!`), membuktikan `UPDATE` berhasil & `DELETE` pada tabel transaksi gagal (`ERROR 1142`)
-- [`uji_akses/uji_akses_analis.sql`](uji_akses/uji_akses_analis.sql) — Login sebagai `analis_animelist` (Password: `AnalisAnime2026!`), membuktikan `SELECT` berhasil & `INSERT`/`UPDATE`/`DELETE` gagal (`ERROR 1142`)
-- [`uji_akses/uji_transaksi_error.sql`](uji_akses/uji_transaksi_error.sql) — Demo interaktif `ERROR 1062` + `ROLLBACK` langsung saat presentasi
-- [`uji_akses/uji_rollback_otomatis.sql`](uji_akses/uji_rollback_otomatis.sql) — Versi *stored procedure*: `ROLLBACK` otomatis saat `ERROR 1062` lewat `SQLEXCEPTION` handler
+- [`uji_akses/uji_akses_admin.sql`](uji_akses/uji_akses_admin.sql) — Login sebagai `admin_animelist` (Password: `AdminAnime2026!`).
+- [`uji_akses/uji_akses_staf.sql`](uji_akses/uji_akses_staf.sql) — Login sebagai `staf_animelist` (Password: `StafAnime2026!`), membuktikan `UPDATE` berhasil & `DELETE` pada tabel transaksi gagal (`ERROR 1142`).
+- [`uji_akses/uji_akses_analis.sql`](uji_akses/uji_akses_analis.sql) — Login sebagai `analis_animelist` (Password: `AnalisAnime2026!`), membuktikan `SELECT` berhasil & `INSERT`/`UPDATE`/`DELETE` gagal (`ERROR 1142`).
+- [`uji_akses/uji_transaksi_error.sql`](uji_akses/uji_transaksi_error.sql) — Demo interaktif `ERROR 1062` + `ROLLBACK` langsung saat presentasi.
+- [`uji_akses/uji_rollback_otomatis.sql`](uji_akses/uji_rollback_otomatis.sql) — Versi *stored procedure*: `ROLLBACK` otomatis saat `ERROR 1062` lewat `SQLEXCEPTION` handler.
 
 > **Catatan impor phpMyAdmin:** [db_animelist.sql](db_animelist.sql) sengaja dibuat tanpa `DELIMITER` / `CREATE PROCEDURE` supaya bisa diimpor sekaligus tanpa error `#2014 Commands out of sync`. Untuk [uji_rollback_otomatis.sql](uji_akses/uji_rollback_otomatis.sql), gunakan tab **Import** phpMyAdmin atau jalankan lewat MySQL Workbench, jangan ditempel ke kotak query phpMyAdmin.
 
@@ -163,7 +163,7 @@ Lihat panduan lengkap daftar screenshot `EXPLAIN`, `SHOW GRANTS`, `ERROR 1142`, 
 
 ### 5.4 Dokumentasi Presentasi, Laporan, & Audit (`outputs/`)
 
-- [`outputs/Presentasi-Akhir-Basis-Data-db_animelist.pptx`](outputs/Presentasi-Akhir-Basis-Data-db_animelist.pptx) — Slide presentasi 10 halaman (16:9, tema *Paper & Ink*) lengkap dengan diagram ERD dan *speaker notes*
-- [`outputs/Laporan-Proyek-Akhir-Basis-Data-db_animelist.docx`](outputs/Laporan-Proyek-Akhir-Basis-Data-db_animelist.docx) — Laporan lengkap proyek akhir dalam format Word
-- [`outputs/Naskah-Pembicara-dan-QA.docx`](outputs/Naskah-Pembicara-dan-QA.docx) & [`outputs/Naskah-Pembicara-dan-QA.md`](outputs/Naskah-Pembicara-dan-QA.md) — Naskah pembicara 10 slide (durasi 9:55) dan 5 Q&A dosen
-- [`outputs/Laporan-Audit-Kepatuhan.md`](outputs/Laporan-Audit-Kepatuhan.md) — Laporan pencocokan artefak proyek terhadap instruksi tugas dan rubrik penilaian
+- [`outputs/Presentasi-Akhir-Basis-Data-db_animelist.pptx`](outputs/Presentasi-Akhir-Basis-Data-db_animelist.pptx) — Slide presentasi 10 halaman (16:9, tema *Paper & Ink*) lengkap dengan diagram ERD dan *speaker notes*.
+- [`outputs/Laporan-Proyek-Akhir-Basis-Data-db_animelist.docx`](outputs/Laporan-Proyek-Akhir-Basis-Data-db_animelist.docx) — Laporan lengkap proyek akhir dalam format Word.
+- [`outputs/Naskah-Pembicara-dan-QA.docx`](outputs/Naskah-Pembicara-dan-QA.docx) & [`outputs/Naskah-Pembicara-dan-QA.md`](outputs/Naskah-Pembicara-dan-QA.md) — Naskah pembicara 10 slide (durasi 9:55) dan 5 Q&A dosen.
+- [`outputs/Laporan-Audit-Kepatuhan.md`](outputs/Laporan-Audit-Kepatuhan.md) — Laporan pencocokan artefak proyek terhadap instruksi tugas dan rubrik penilaian.
