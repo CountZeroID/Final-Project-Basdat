@@ -155,7 +155,7 @@ Daftar skrip pengujian terpisah di folder [`uji_akses/`](uji_akses/):
 - [`uji_akses/uji_transaksi_error.sql`](uji_akses/uji_transaksi_error.sql) — Demo interaktif `ERROR 1062` + `ROLLBACK` langsung saat presentasi
 - [`uji_akses/uji_rollback_otomatis.sql`](uji_akses/uji_rollback_otomatis.sql) — Versi *stored procedure*: `ROLLBACK` otomatis saat `ERROR 1062` lewat `SQLEXCEPTION` handler
 
-> **Catatan impor phpMyAdmin:** [db_animelist.sql](db_animelist.sql) sengaja dibuat tanpa `DELIMITER` / `CREATE PROCEDURE` supaya bisa diimpor sekaligus tanpa error `#2014 Commands out of sync`. Untuk [uji_rollback_otomatis.sql](uji_akses/uji_rollback_otomatis.sql), gunakan tab **Import** phpMyAdmin atau jalankan lewat MySQL Workbench — jangan ditempel ke kotak query phpMyAdmin.
+> **Catatan impor phpMyAdmin:** [db_animelist.sql](db_animelist.sql) sengaja dibuat tanpa `DELIMITER` / `CREATE PROCEDURE` supaya bisa diimpor sekaligus tanpa error `#2014 Commands out of sync`. Untuk [uji_rollback_otomatis.sql](uji_akses/uji_rollback_otomatis.sql), gunakan tab **Import** phpMyAdmin atau jalankan lewat MySQL Workbench, jangan ditempel ke kotak query phpMyAdmin.
 
 ### 5.3 Bukti Tangkapan Layar (`bukti/`)
 
