@@ -1,8 +1,6 @@
-# Panduan Pengambilan Bukti Tangkapan Layar (`bukti/`)
+# Bukti Tangkapan Layar (`bukti/`)
 
-Simpan tangkapan layar (screenshot) hasil eksekusi dari **phpMyAdmin (XAMPP)** atau **MySQL Workbench** ke dalam folder `bukti/` ini sebelum pengumpulan atau demo:
-
-| Nama File Disarankan | Bagian di `db_animelist.sql` / `uji_akses/` | Hal yang Harus Terlihat di Screenshot |
+| Nama File | Bagian di `db_animelist.sql` / `uji_akses/` | Hal yang Terlihat di Screenshot |
 | :--- | :--- | :--- |
 | `01_struktur_tabel_8.png` | Bagian 1 (DDL) | Daftar 8 tabel pada database `db_animelist` beserta jumlah baris (20–50 baris per tabel). |
 | `02_explain_before_index.png` | Bagian 5A (`EXPLAIN` sebelum `CREATE INDEX`) | Tidak ada indeks kandidat: `possible_keys = NULL`, `key = fk_dt_anime`, `rows` = seluruh baris tabel. |
