@@ -1,11 +1,4 @@
 -- ============================================================================
--- PROYEK AKHIR BASIS DATA (PERTEMUAN 9 - 14)
--- Studi Kasus : db_animelist (Sistem Katalog & Pelacakan Tontonan Anime)
--- Engine      : InnoDB | Charset: utf8mb4 | Normalisasi: 3NF (8 Tabel)
--- Kompatibel  : MySQL 8.0+ & MariaDB 10.4+ (XAMPP)
--- ============================================================================
-
--- ============================================================================
 -- BAGIAN 0: RESET LINGKUNGAN (AGAR SKRIP AMAN DIJALANKAN ULANG TANPA ERROR)
 -- ============================================================================
 DROP DATABASE IF EXISTS db_animelist;
@@ -471,9 +464,3 @@ SELECT 'AFTER COMMIT 7B (daftar_tontonan)' AS tahap, id_pengguna, id_anime, stat
 FROM daftar_tontonan WHERE id_pengguna = 1 AND id_anime = 6;
 SELECT 'AFTER COMMIT 7B (ulasan)' AS tahap, id_ulasan, id_pengguna, id_anime, rekomendasi, isi_ulasan
 FROM ulasan WHERE id_pengguna = 1 AND id_anime = 6;
-
--- 7C. SKENARIO ERROR SUNGGUHAN (ERROR 1062 DUPLICATE KEY -> ROLLBACK)
--- Catatan: pengujian ini sengaja dipisah ke folder uji_akses/ agar skrip utama
--- tetap aman diimpor sekaligus lewat phpMyAdmin (tanpa DELIMITER / stored procedure).
---   - uji_akses/uji_transaksi_error.sql    : demo interaktif ERROR 1062 + ROLLBACK
---   - uji_akses/uji_rollback_otomatis.sql  : versi stored procedure (ROLLBACK otomatis via SQLEXCEPTION handler)
